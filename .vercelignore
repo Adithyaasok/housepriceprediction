@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+notebooks/
+dataset/
+House_project.ipynb
+Housing_Price (1).csv
