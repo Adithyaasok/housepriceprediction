@@ -1,8 +1,8 @@
 {
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/api/index"
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app/app.py": {
+      "excludeFiles": "{notebooks/**,dataset/**,House_project.ipynb,Housing_Price (1).csv}"
     }
-  ]
+  }
 }
